@@ -1,0 +1,13 @@
+{
+  "name": "network-setup-tool",
+  "version": "1.0.0",
+  "description": "網路配置工具",
+  "main": "network-setup-tool.js",
+  "scripts": {
+    "start": "node network-setup-tool.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
+}

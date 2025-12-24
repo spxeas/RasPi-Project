@@ -1,0 +1,18 @@
+{
+  "name": "traffic-light-server",
+  "version": "1.0.0",
+  "description": "交通燈控制伺服器",
+  "main": "traffic-light-server.js",
+  "scripts": {
+    "start": "node traffic-light-server.js",
+    "dev": "nodemon traffic-light-server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "onoff": "^6.0.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
